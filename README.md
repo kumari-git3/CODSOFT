@@ -1,11 +1,17 @@
-# Rule-Based Chatbot
+# CODSOFT AI CHATBOT
 
-This is a simple chatbot project developed using Python.
+This is a Rule-Based AI Chatbot developed using Python for the CodSoft Artificial Intelligence Internship.
 
 ## Features
-- Greets users
-- Answers simple questions
-- Exit option
+- Greetings
+- Date and Time
+- Jokes
+- Motivational Quotes
+- Calculator
+- Weather Message
 
 ## Technologies Used
 - Python
+
+## Author
+Kumari Bonu
